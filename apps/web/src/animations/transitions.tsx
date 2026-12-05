@@ -28,7 +28,6 @@ export const routeTransitionVariants: Record<string, Variants> = {
   women: fade(0, 12),
   unisex: fade(0, 8),
   newArrivals: fade(0, 8),
-  bestsellers: fade(0, 8),
   limitedEdition: fade(0, 8, 0.45),
   productDetails: fade(0, 12),
   compare: fade(0, 8),
@@ -37,9 +36,6 @@ export const routeTransitionVariants: Record<string, Variants> = {
   journal: fade(0, 12),
   about: fade(0, 10),
   sizeGuide: fade(0, 8),
-  cart: fade(20, 0, 0.35),
-  checkout: fade(0, 8, 0.32),
-  orderSuccess: fade(0, 12, 0.5),
   default: fade(0, 6, 0.35),
 };
 
@@ -52,7 +48,6 @@ export const getRouteTransitionKey = (pathname: string): string => {
   if (pathname === '/women') return 'women';
   if (pathname === '/unisex') return 'unisex';
   if (pathname === '/new-arrivals') return 'newArrivals';
-  if (pathname === '/bestsellers') return 'bestsellers';
   if (pathname === '/limited-edition') return 'limitedEdition';
   if (pathname.startsWith('/watch/')) return 'productDetails';
   if (pathname === '/compare') return 'compare';
@@ -61,9 +56,6 @@ export const getRouteTransitionKey = (pathname: string): string => {
   if (pathname.startsWith('/journal')) return 'journal';
   if (pathname === '/about') return 'about';
   if (pathname === '/size-guide') return 'sizeGuide';
-  if (pathname === '/cart') return 'cart';
-  if (pathname === '/checkout') return 'checkout';
-  if (pathname.startsWith('/order-success')) return 'orderSuccess';
   return 'default';
 };
 
@@ -85,7 +77,6 @@ const ROUTE_LABELS: Record<string, string> = {
   women: "Women's Timepieces",
   unisex: 'Unisex Timepieces',
   newArrivals: 'New Arrivals',
-  bestsellers: 'Bestsellers',
   limitedEdition: 'Limited Editions',
   productDetails: 'The Reference',
   compare: 'Compare',
@@ -94,15 +85,12 @@ const ROUTE_LABELS: Record<string, string> = {
   journal: 'The Gazette',
   about: 'Our Story',
   sizeGuide: 'Size Guide',
-  cart: 'Your Bag',
-  checkout: 'Secure Checkout',
-  orderSuccess: 'Order Confirmed',
   default: 'One Moment',
 };
 
 const getCurtainStyle = (key: string): CurtainStyle => {
-  if (['home', 'productDetails', 'watchFinder', 'orderSuccess', 'collectionSlug'].includes(key)) return 'iris';
-  if (['shop', 'men', 'cart', 'checkout', 'compare', 'journal'].includes(key)) return 'sweep';
+  if (['home', 'productDetails', 'watchFinder', 'collectionSlug'].includes(key)) return 'iris';
+  if (['shop', 'men', 'compare', 'journal'].includes(key)) return 'sweep';
   return 'shutter';
 };
 

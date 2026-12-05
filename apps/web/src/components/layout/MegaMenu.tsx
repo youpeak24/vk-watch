@@ -17,7 +17,6 @@ const columns = [
       { label: "Women's Watches", to: '/women' },
       { label: 'Unisex Watches', to: '/unisex' },
       { label: 'New Arrivals', to: '/new-arrivals' },
-      { label: 'Bestselling Timepieces', to: '/bestsellers' },
       { label: 'Limited Editions (Numbered)', to: '/limited-edition' },
     ],
   },

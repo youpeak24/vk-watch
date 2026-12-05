@@ -16,50 +16,26 @@ export const PolicyPage: React.FC<{ title: string; subtitle: string; content: st
   );
 };
 
-export const ShippingPolicyPage = () => (
-  <PolicyPage
-    title="Shipping & Transit Policy"
-    subtitle="Global White-Glove Dispatch"
-    content={[
-      'VK TIME provides complimentary, fully insured express transit on all domestic and international timepiece orders.',
-      'All timepieces are hand-vaulted in our solid walnut presentation cases and handed over to specialized luxury logistics carriers with biometric signature confirmation upon delivery.',
-      'Standard domestic dispatch delivers within 2–4 business days. International orders typically clear customs within 4–7 business days.',
-    ]}
-  />
-);
-
-export const ReturnPolicyPage = () => (
-  <PolicyPage
-    title="Return & Refund Guarantee"
-    subtitle="Client Satisfaction Protocol"
-    content={[
-      'We extend a 14-day complimentary return concierge on all unworn timepieces in original condition with intact security tags and protective foils.',
-      'Upon initiating a return, our concierge arranges white-glove courier pickup at your destination.',
-      'Following master horologist inspection of movement seals and casing, authorized refunds are processed within 3–5 business days to the original payment instrument.',
-    ]}
-  />
-);
-
 export const PrivacyPolicyPage = () => (
   <PolicyPage
-    title="Privacy & Data Governance"
-    subtitle="Master Confidentiality"
+    title="Privacy Policy"
+    subtitle="Your Information"
     content={[
-      'VK TIME treats customer personal information under stringent confidentiality protocols. We never sell, rent, or trade client telemetry or contact data.',
-      'Financial data processed through our payment gateways adheres to level-1 PCI-DSS encryption standards. Payment details are not stored on our local application servers.',
-      'Clients may request full ledger erasure or order receipt history export at any time by contacting our concierge desk.',
+      'This is an informational website. It has no accounts, forms or payments, and it does not ask visitors for personal information.',
+      'Your browser stores the list of watches you choose to compare and remembers that the opening animation has played. This data stays on your device and you can clear it in your browser settings.',
+      'If you email or call us, the details you share are used only to respond to you. The hosting provider and font service may record standard technical data such as IP address and browser type.',
     ]}
   />
 );
 
 export const TermsPage = () => (
   <PolicyPage
-    title="Terms & Conditions of Sale"
-    subtitle="Commercial Governance"
+    title="Terms of Use"
+    subtitle="Using This Website"
     content={[
-      'All acquisitions through the VK TIME platform constitute a legally binding agreement under Indian commercial governance and international trade guidelines.',
-      'Prices, specifications, and limited-edition numbering availability are verified in real time against our database inventory before confirmation.',
-      'Unauthorized reproduction of the VK monogram, trademarks, or horological literature is strictly prohibited.',
+      'This website presents general information about VK TIME watches and watchmaking. Nothing on it is an offer for sale.',
+      'Specifications, images and availability of models may change without notice and should be confirmed with VK TIME.',
+      'Unauthorized reproduction of the VK monogram, trademarks, artwork or text is not permitted.',
     ]}
   />
 );

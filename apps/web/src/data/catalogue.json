@@ -81,14 +81,10 @@
       "gender": "Men",
       "movementType": "Automatic",
       "caseDiameterMm": 40,
-      "price": 48500,
-      "compareAtPrice": 54000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 18,
       "primaryImage": "/images/watches/vk-sovereign-automatic-40-front.svg",
       "secondaryImage": "/images/watches/vk-sovereign-automatic-40-tilt.svg",
       "galleryImages": [
@@ -146,13 +142,11 @@
         "productWeightGrams": 78.5,
         "wristSizeMinMm": 155,
         "wristSizeMaxMm": 215,
-        "warrantyYears": 5,
         "packageContents": [
           "VK TIME Sovereign Automatic Watch",
           "Handcrafted Walnut & Leather Presentation Box",
           "Signed Certificate of Authenticity & Chronometer Card",
-          "Microfibre Polishing Cloth with Embossed Monogram",
-          "5-Year International Warranty Booklet"
+          "Microfibre Polishing Cloth with Embossed Monogram"
         ],
         "careInstructions": "Rinse with fresh water after saltwater exposure. Have seals checked every 24 months. Service movement every 4-5 years.",
         "collection": "The Automatic Collection",
@@ -171,9 +165,6 @@
           "dialColour": "Warm Ivory",
           "strapColour": "Espresso Brown",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 48500,
-          "compareAtPrice": 54000,
-          "stock": 10,
           "imageUrls": [
             "/images/watches/vk-sovereign-automatic-40-front.svg"
           ]
@@ -185,16 +176,11 @@
           "dialColour": "Midnight Obsidian",
           "strapColour": "Onyx Black",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 48500,
-          "compareAtPrice": 54000,
-          "stock": 8,
           "imageUrls": [
             "/images/watches/vk-sovereign-automatic-40-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -217,14 +203,10 @@
       "gender": "Unisex",
       "movementType": "Quartz",
       "caseDiameterMm": 38,
-      "price": 24500,
-      "compareAtPrice": 28000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 25,
       "primaryImage": "/images/watches/vk-monolith-minimalist-38-front.svg",
       "secondaryImage": "/images/watches/vk-monolith-minimalist-38-tilt.svg",
       "galleryImages": [
@@ -282,13 +264,11 @@
         "productWeightGrams": 58,
         "wristSizeMinMm": 140,
         "wristSizeMaxMm": 205,
-        "warrantyYears": 3,
         "packageContents": [
           "VK TIME Monolith Watch",
           "Eco-Luxury Recycled Presentation Box",
           "Strap Adjustment Tool",
-          "Certificate of Authenticity",
-          "3-Year Warranty Guide"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Clean with damp cloth. Avoid magnetic fields in excess of standard domestic levels.",
         "collection": "The Minimal Collection",
@@ -307,9 +287,6 @@
           "dialColour": "Porcelain White",
           "strapColour": "Platinum Silver",
           "strapMaterial": "Milanese Mesh",
-          "price": 24500,
-          "compareAtPrice": 28000,
-          "stock": 15,
           "imageUrls": [
             "/images/watches/vk-monolith-minimalist-38-front.svg"
           ]
@@ -321,16 +298,11 @@
           "dialColour": "Graphite Charcoal",
           "strapColour": "Gunmetal",
           "strapMaterial": "Milanese Mesh",
-          "price": 24500,
-          "compareAtPrice": 28000,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-monolith-minimalist-38-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -353,14 +325,10 @@
       "gender": "Men",
       "movementType": "Chronograph",
       "caseDiameterMm": 42,
-      "price": 38900,
-      "compareAtPrice": 44000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 12,
       "primaryImage": "/images/watches/vk-aero-chronograph-42-front.svg",
       "secondaryImage": "/images/watches/vk-aero-chronograph-42-tilt.svg",
       "galleryImages": [
@@ -418,13 +386,11 @@
         "productWeightGrams": 145,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 3,
         "packageContents": [
           "VK TIME Aero Chronograph Watch",
           "Deluxe Presentation Box",
           "Extra Black Rally Perforated Leather Strap",
-          "Strap Changing Tool",
-          "Warranty Booklet"
+          "Strap Changing Tool"
         ],
         "careInstructions": "Ensure pushers are not operated while submerged under water.",
         "collection": "The Chronograph Collection",
@@ -443,9 +409,6 @@
           "dialColour": "Panda White/Black",
           "strapColour": "Brushed Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 38900,
-          "compareAtPrice": 44000,
-          "stock": 12,
           "imageUrls": [
             "/images/watches/vk-aero-chronograph-42-front.svg"
           ]
@@ -457,16 +420,11 @@
           "dialColour": "Reverse Panda Black",
           "strapColour": "Brushed Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 38900,
-          "compareAtPrice": 44000,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-aero-chronograph-42-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -489,14 +447,10 @@
       "gender": "Women",
       "movementType": "Quartz",
       "caseDiameterMm": 34,
-      "price": 32000,
-      "compareAtPrice": 36500,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 14,
       "primaryImage": "/images/watches/vk-aurora-celeste-34-front.svg",
       "secondaryImage": "/images/watches/vk-aurora-celeste-34-tilt.svg",
       "galleryImages": [
@@ -554,12 +508,10 @@
         "productWeightGrams": 42,
         "wristSizeMinMm": 135,
         "wristSizeMaxMm": 185,
-        "warrantyYears": 3,
         "packageContents": [
           "VK TIME Aurora Céleste Timepiece",
           "Luxury Velvet Lined Ivory Box",
-          "Certificate of Authenticity",
-          "Warranty Card"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Avoid prolonged submersion and aggressive cosmetic sprays.",
         "collection": "The Signature Collection",
@@ -578,9 +530,6 @@
           "dialColour": "Mother-of-Pearl",
           "strapColour": "Porcelain Ivory",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 32000,
-          "compareAtPrice": 36500,
-          "stock": 14,
           "imageUrls": [
             "/images/watches/vk-aurora-celeste-34-front.svg"
           ]
@@ -592,16 +541,11 @@
           "dialColour": "Blue Mother-of-Pearl",
           "strapColour": "Midnight Navy",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 32000,
-          "compareAtPrice": 36500,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-aurora-celeste-34-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -624,15 +568,11 @@
       "gender": "Unisex",
       "movementType": "Mechanical",
       "caseDiameterMm": 41,
-      "price": 89000,
-      "compareAtPrice": 99000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": false,
       "isLimitedEdition": true,
       "editionLimit": 300,
-      "stock": 7,
       "primaryImage": "/images/watches/vk-chronos-skeleton-limited-41-front.svg",
       "secondaryImage": "/images/watches/vk-chronos-skeleton-limited-41-tilt.svg",
       "galleryImages": [
@@ -690,14 +630,12 @@
         "productWeightGrams": 82,
         "wristSizeMinMm": 155,
         "wristSizeMaxMm": 215,
-        "warrantyYears": 5,
         "packageContents": [
           "VK TIME Chronos Skeleton Limited Edition (Numbered X/300)",
           "Collector Handcrafted Walnut Wood Presentation Vault",
           "Signed Certificate of Limitation by Master Watchmaker",
           "Horological Loupe for Movement Inspection",
-          "Leather Travel Watch Roll",
-          "5-Year Master Warranty Concierge Card"
+          "Leather Travel Watch Roll"
         ],
         "careInstructions": "Wind gently once daily until subtle resistance is felt. Never force past stop.",
         "collection": "The Signature Collection",
@@ -716,9 +654,6 @@
           "dialColour": "Anthracite Skeleton",
           "strapColour": "Graphite Grey",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 89000,
-          "compareAtPrice": 99000,
-          "stock": 7,
           "imageUrls": [
             "/images/watches/vk-chronos-skeleton-limited-41-front.svg"
           ]
@@ -730,16 +665,11 @@
           "dialColour": "Rose Gold Skeleton",
           "strapColour": "Cognac Brown",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 89000,
-          "compareAtPrice": 99000,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-chronos-skeleton-limited-41-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -762,14 +692,10 @@
       "gender": "Men",
       "movementType": "Automatic",
       "caseDiameterMm": 39,
-      "price": 44000,
-      "compareAtPrice": 49500,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 16,
       "primaryImage": "/images/watches/vk-heritage-automatic-39-front.svg",
       "secondaryImage": "/images/watches/vk-heritage-automatic-39-tilt.svg",
       "galleryImages": [
@@ -827,12 +753,10 @@
         "productWeightGrams": 72,
         "wristSizeMinMm": 150,
         "wristSizeMaxMm": 210,
-        "warrantyYears": 3,
         "packageContents": [
           "VK TIME Heritage Automatic Watch",
           "Signature Ivory Presentation Box",
-          "Certificate of Authenticity",
-          "Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Keep away from excessive heat or strong magnetizers.",
         "collection": "The Classic Collection",
@@ -851,9 +775,6 @@
           "dialColour": "Silver Sector",
           "strapColour": "Chestnut Tan",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 44000,
-          "compareAtPrice": 49500,
-          "stock": 16,
           "imageUrls": [
             "/images/watches/vk-heritage-automatic-39-front.svg"
           ]
@@ -865,16 +786,11 @@
           "dialColour": "Royal Navy Sector",
           "strapColour": "Dark Havana",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 44000,
-          "compareAtPrice": 49500,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-heritage-automatic-39-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -883,7 +799,7 @@
       "slug": "vk-regent-moonphase-41",
       "title": "VK Regent Moonphase 41",
       "subtitle": "Midnight Sunburst | Moonphase | Gold Case",
-      "description": "A celestial complication framed in champagne gold. The Regent traces the lunar cycle across a deep midnight dial, its faceted dauphine hands catching light with every turn of the wrist. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "A celestial complication framed in champagne gold. The Regent traces the lunar cycle across a deep midnight dial, its faceted dauphine hands catching light with every turn of the wrist. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "41mm automatic moonphase in warm gold with a midnight sunburst dial.",
       "collectionSlug": "the-signature-collection",
       "collectionName": "The Signature Collection",
@@ -897,15 +813,11 @@
       "gender": "Men",
       "movementType": "Automatic",
       "caseDiameterMm": 41,
-      "price": 76500,
-      "compareAtPrice": 84000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": false,
       "isLimitedEdition": true,
       "editionLimit": 150,
-      "stock": 9,
       "primaryImage": "/images/watches/vk-regent-moonphase-41-front.svg",
       "secondaryImage": "/images/watches/vk-regent-moonphase-41-tilt.svg",
       "galleryImages": [
@@ -963,12 +875,10 @@
         "productWeightGrams": 74,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Regent Moonphase 41 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Signature Collection",
@@ -987,9 +897,6 @@
           "dialColour": "Midnight Blue",
           "strapColour": "Dark Havana",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 76500,
-          "compareAtPrice": 84000,
-          "stock": 4,
           "imageUrls": [
             "/images/watches/vk-regent-moonphase-41-front.svg"
           ]
@@ -1001,16 +908,11 @@
           "dialColour": "Champagne Ivory",
           "strapColour": "Cognac",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 76500,
-          "compareAtPrice": 84000,
-          "stock": 4,
           "imageUrls": [
             "/images/watches/vk-regent-moonphase-41-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1019,7 +921,7 @@
       "slug": "vk-navigator-diver-44",
       "title": "VK Navigator Diver 44",
       "subtitle": "300m | Ceramic Bezel | Ocean Blue",
-      "description": "Built for pressure. A unidirectional ceramic bezel, oversized luminous markers and a screw-down crown make the Navigator a dependable companion from reef to boardroom. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Built for pressure. A unidirectional ceramic bezel, oversized luminous markers and a screw-down crown make the Navigator a dependable companion from reef to boardroom. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "44mm professional diver with ceramic bezel and 300m water resistance.",
       "collectionSlug": "the-automatic-collection",
       "collectionName": "The Automatic Collection",
@@ -1033,14 +935,10 @@
       "gender": "Men",
       "movementType": "Automatic",
       "caseDiameterMm": 44,
-      "price": 58900,
-      "compareAtPrice": 65000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 22,
       "primaryImage": "/images/watches/vk-navigator-diver-44-front.svg",
       "secondaryImage": "/images/watches/vk-navigator-diver-44-tilt.svg",
       "galleryImages": [
@@ -1098,12 +996,10 @@
         "productWeightGrams": 150,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Navigator Diver 44 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Automatic Collection",
@@ -1122,9 +1018,6 @@
           "dialColour": "Ocean Blue",
           "strapColour": "Brushed Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 58900,
-          "compareAtPrice": 65000,
-          "stock": 11,
           "imageUrls": [
             "/images/watches/vk-navigator-diver-44-front.svg"
           ]
@@ -1136,16 +1029,11 @@
           "dialColour": "Abyss Black",
           "strapColour": "Black",
           "strapMaterial": "Silicone Sport",
-          "price": 58900,
-          "compareAtPrice": 65000,
-          "stock": 11,
           "imageUrls": [
             "/images/watches/vk-navigator-diver-44-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1154,7 +1042,7 @@
       "slug": "vk-obsidian-chronograph-43",
       "title": "VK Obsidian Chronograph 43",
       "subtitle": "All-Black PVD | Tri-Compax | Red Accents",
-      "description": "A study in black. Matte surfaces absorb the light while crimson chronograph hands cut through with absolute legibility. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "A study in black. Matte surfaces absorb the light while crimson chronograph hands cut through with absolute legibility. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "43mm stealth-black chronograph with tri-compax registers.",
       "collectionSlug": "the-chronograph-collection",
       "collectionName": "The Chronograph Collection",
@@ -1168,14 +1056,10 @@
       "gender": "Men",
       "movementType": "Chronograph",
       "caseDiameterMm": 43,
-      "price": 42900,
-      "compareAtPrice": 48000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 16,
       "primaryImage": "/images/watches/vk-obsidian-chronograph-43-front.svg",
       "secondaryImage": "/images/watches/vk-obsidian-chronograph-43-tilt.svg",
       "galleryImages": [
@@ -1233,12 +1117,10 @@
         "productWeightGrams": 77,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Obsidian Chronograph 43 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Chronograph Collection",
@@ -1257,9 +1139,6 @@
           "dialColour": "Matte Obsidian",
           "strapColour": "Black",
           "strapMaterial": "Silicone Sport",
-          "price": 42900,
-          "compareAtPrice": 48000,
-          "stock": 8,
           "imageUrls": [
             "/images/watches/vk-obsidian-chronograph-43-front.svg"
           ]
@@ -1271,16 +1150,11 @@
           "dialColour": "Racing Blue",
           "strapColour": "Navy",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 42900,
-          "compareAtPrice": 48000,
-          "stock": 8,
           "imageUrls": [
             "/images/watches/vk-obsidian-chronograph-43-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1289,7 +1163,7 @@
       "slug": "vk-terra-field-40",
       "title": "VK Terra Field 40",
       "subtitle": "Titanium | Forest Dial | Field Numerals",
-      "description": "Rugged restraint. Grade 5 titanium, a forest-green dial and bold numerals recall the instruments of early expedition teams. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Rugged restraint. Grade 5 titanium, a forest-green dial and bold numerals recall the instruments of early expedition teams. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "40mm lightweight titanium field watch with high-contrast numerals.",
       "collectionSlug": "the-classic-collection",
       "collectionName": "The Classic Collection",
@@ -1303,13 +1177,10 @@
       "gender": "Men",
       "movementType": "Automatic",
       "caseDiameterMm": 40,
-      "price": 36500,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 30,
       "primaryImage": "/images/watches/vk-terra-field-40-front.svg",
       "secondaryImage": "/images/watches/vk-terra-field-40-tilt.svg",
       "galleryImages": [
@@ -1367,12 +1238,10 @@
         "productWeightGrams": 72,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Terra Field 40 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Classic Collection",
@@ -1391,8 +1260,6 @@
           "dialColour": "Forest Green",
           "strapColour": "Field Tan",
           "strapMaterial": "Suede Calfskin",
-          "price": 36500,
-          "stock": 15,
           "imageUrls": [
             "/images/watches/vk-terra-field-40-front.svg"
           ]
@@ -1404,15 +1271,11 @@
           "dialColour": "Desert Sand",
           "strapColour": "Olive",
           "strapMaterial": "Suede Calfskin",
-          "price": 36500,
-          "stock": 15,
           "imageUrls": [
             "/images/watches/vk-terra-field-40-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1421,7 +1284,7 @@
       "slug": "vk-statesman-handwound-38",
       "title": "VK Statesman Hand-Wound 38",
       "subtitle": "Roman Enamel Dial | Small Seconds | Gold",
-      "description": "The ceremony of winding, preserved. A fluted gold bezel surrounds a cream enamel-style dial with blued leaf hands. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "The ceremony of winding, preserved. A fluted gold bezel surrounds a cream enamel-style dial with blued leaf hands. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "38mm hand-wound dress watch with Roman numerals and small seconds.",
       "collectionSlug": "the-classic-collection",
       "collectionName": "The Classic Collection",
@@ -1435,14 +1298,10 @@
       "gender": "Men",
       "movementType": "Mechanical",
       "caseDiameterMm": 38,
-      "price": 52000,
-      "compareAtPrice": 58500,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 12,
       "primaryImage": "/images/watches/vk-statesman-handwound-38-front.svg",
       "secondaryImage": "/images/watches/vk-statesman-handwound-38-tilt.svg",
       "galleryImages": [
@@ -1500,12 +1359,10 @@
         "productWeightGrams": 68,
         "wristSizeMinMm": 145,
         "wristSizeMaxMm": 205,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Statesman Hand-Wound 38 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Classic Collection",
@@ -1524,9 +1381,6 @@
           "dialColour": "Cream Enamel",
           "strapColour": "Mahogany",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 52000,
-          "compareAtPrice": 58500,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-statesman-handwound-38-front.svg"
           ]
@@ -1538,16 +1392,11 @@
           "dialColour": "Onyx",
           "strapColour": "Black",
           "strapMaterial": "Alligator-Embossed Leather",
-          "price": 52000,
-          "compareAtPrice": 58500,
-          "stock": 6,
           "imageUrls": [
             "/images/watches/vk-statesman-handwound-38-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1556,7 +1405,7 @@
       "slug": "vk-celeste-rose-30",
       "title": "VK Céleste Rose 30",
       "subtitle": "Blush Sunburst | Rose Gold Mesh | 30mm",
-      "description": "Soft light, set in rose gold. The blush sunburst dial shifts tone through the day, held by a supple woven mesh bracelet. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Soft light, set in rose gold. The blush sunburst dial shifts tone through the day, held by a supple woven mesh bracelet. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "30mm rose-gold watch with blush dial and fluid Milanese mesh.",
       "collectionSlug": "the-minimal-collection",
       "collectionName": "The Minimal Collection",
@@ -1570,14 +1419,10 @@
       "gender": "Women",
       "movementType": "Quartz",
       "caseDiameterMm": 30,
-      "price": 21500,
-      "compareAtPrice": 25000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 34,
       "primaryImage": "/images/watches/vk-celeste-rose-30-front.svg",
       "secondaryImage": "/images/watches/vk-celeste-rose-30-tilt.svg",
       "galleryImages": [
@@ -1635,12 +1480,10 @@
         "productWeightGrams": 54,
         "wristSizeMinMm": 130,
         "wristSizeMaxMm": 185,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Céleste Rose 30 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Minimal Collection",
@@ -1659,9 +1502,6 @@
           "dialColour": "Blush Pink",
           "strapColour": "Rose Gold",
           "strapMaterial": "Milanese Mesh",
-          "price": 21500,
-          "compareAtPrice": 25000,
-          "stock": 17,
           "imageUrls": [
             "/images/watches/vk-celeste-rose-30-front.svg"
           ]
@@ -1673,16 +1513,11 @@
           "dialColour": "Warm White",
           "strapColour": "Silver",
           "strapMaterial": "Milanese Mesh",
-          "price": 21500,
-          "compareAtPrice": 25000,
-          "stock": 17,
           "imageUrls": [
             "/images/watches/vk-celeste-rose-30-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1691,7 +1526,7 @@
       "slug": "vk-lumiere-diamond-32",
       "title": "VK Lumière Diamond 32",
       "subtitle": "Mother-of-Pearl | Stone-Set Bezel | Steel",
-      "description": "Forty-eight faceted stones frame a luminous pearl dial. Lumière was drawn for evenings that deserve to be remembered. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Forty-eight faceted stones frame a luminous pearl dial. Lumière was drawn for evenings that deserve to be remembered. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "32mm stone-set bezel with mother-of-pearl dial on a steel bracelet.",
       "collectionSlug": "the-signature-collection",
       "collectionName": "The Signature Collection",
@@ -1705,14 +1540,10 @@
       "gender": "Women",
       "movementType": "Quartz",
       "caseDiameterMm": 32,
-      "price": 46800,
-      "compareAtPrice": 52000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 11,
       "primaryImage": "/images/watches/vk-lumiere-diamond-32-front.svg",
       "secondaryImage": "/images/watches/vk-lumiere-diamond-32-tilt.svg",
       "galleryImages": [
@@ -1770,12 +1601,10 @@
         "productWeightGrams": 109,
         "wristSizeMinMm": 130,
         "wristSizeMaxMm": 185,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Lumière Diamond 32 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Signature Collection",
@@ -1794,9 +1623,6 @@
           "dialColour": "White Mother-of-Pearl",
           "strapColour": "Polished Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 46800,
-          "compareAtPrice": 52000,
-          "stock": 5,
           "imageUrls": [
             "/images/watches/vk-lumiere-diamond-32-front.svg"
           ]
@@ -1808,16 +1634,11 @@
           "dialColour": "Rose Pearl",
           "strapColour": "Rose Gold",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 46800,
-          "compareAtPrice": 52000,
-          "stock": 5,
           "imageUrls": [
             "/images/watches/vk-lumiere-diamond-32-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1826,7 +1647,7 @@
       "slug": "vk-solene-gold-28",
       "title": "VK Solène Gold 28",
       "subtitle": "Champagne Dial | Jewellery Bracelet | 28mm",
-      "description": "Petite, precise and radiant. Solène wears like a bracelet and keeps time like an instrument. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Petite, precise and radiant. Solène wears like a bracelet and keeps time like an instrument. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "28mm jewellery watch in champagne gold with matching bracelet.",
       "collectionSlug": "the-classic-collection",
       "collectionName": "The Classic Collection",
@@ -1840,13 +1661,10 @@
       "gender": "Women",
       "movementType": "Quartz",
       "caseDiameterMm": 28,
-      "price": 27900,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 19,
       "primaryImage": "/images/watches/vk-solene-gold-28-front.svg",
       "secondaryImage": "/images/watches/vk-solene-gold-28-tilt.svg",
       "galleryImages": [
@@ -1904,12 +1722,10 @@
         "productWeightGrams": 95,
         "wristSizeMinMm": 130,
         "wristSizeMaxMm": 185,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Solène Gold 28 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Classic Collection",
@@ -1928,8 +1744,6 @@
           "dialColour": "Champagne",
           "strapColour": "Yellow Gold",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 27900,
-          "stock": 9,
           "imageUrls": [
             "/images/watches/vk-solene-gold-28-front.svg"
           ]
@@ -1941,15 +1755,11 @@
           "dialColour": "Ice Silver",
           "strapColour": "Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 27900,
-          "stock": 9,
           "imageUrls": [
             "/images/watches/vk-solene-gold-28-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -1958,7 +1768,7 @@
       "slug": "vk-verona-automatic-36",
       "title": "VK Verona Automatic 36",
       "subtitle": "Emerald Guilloché | Rose Gold | Automatic",
-      "description": "Concentric guilloché ripples across a deep emerald dial, powered by a self-winding calibre visible through the caseback. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Concentric guilloché ripples across a deep emerald dial, powered by a self-winding calibre visible through the caseback. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "36mm automatic with emerald guilloché dial and rose-gold case.",
       "collectionSlug": "the-automatic-collection",
       "collectionName": "The Automatic Collection",
@@ -1972,15 +1782,11 @@
       "gender": "Women",
       "movementType": "Automatic",
       "caseDiameterMm": 36,
-      "price": 49500,
-      "compareAtPrice": 55000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": true,
       "editionLimit": 200,
-      "stock": 8,
       "primaryImage": "/images/watches/vk-verona-automatic-36-front.svg",
       "secondaryImage": "/images/watches/vk-verona-automatic-36-tilt.svg",
       "galleryImages": [
@@ -2038,12 +1844,10 @@
         "productWeightGrams": 65,
         "wristSizeMinMm": 145,
         "wristSizeMaxMm": 205,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Verona Automatic 36 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Automatic Collection",
@@ -2062,9 +1866,6 @@
           "dialColour": "Emerald Green",
           "strapColour": "Emerald",
           "strapMaterial": "Suede Calfskin",
-          "price": 49500,
-          "compareAtPrice": 55000,
-          "stock": 4,
           "imageUrls": [
             "/images/watches/vk-verona-automatic-36-front.svg"
           ]
@@ -2076,16 +1877,11 @@
           "dialColour": "Bordeaux",
           "strapColour": "Wine",
           "strapMaterial": "Suede Calfskin",
-          "price": 49500,
-          "compareAtPrice": 55000,
-          "stock": 4,
           "imageUrls": [
             "/images/watches/vk-verona-automatic-36-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -2094,7 +1890,7 @@
       "slug": "vk-nocturne-noir-34",
       "title": "VK Nocturne Noir 34",
       "subtitle": "Black Sunburst | Stone-Set | Gold",
-      "description": "Made for after dark: a black radiating dial, golden points of light and a bezel that glitters quietly. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Made for after dark: a black radiating dial, golden points of light and a bezel that glitters quietly. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "34mm evening watch with black sunburst dial and stone-set gold bezel.",
       "collectionSlug": "the-minimal-collection",
       "collectionName": "The Minimal Collection",
@@ -2108,13 +1904,10 @@
       "gender": "Women",
       "movementType": "Quartz",
       "caseDiameterMm": 34,
-      "price": 34500,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 21,
       "primaryImage": "/images/watches/vk-nocturne-noir-34-front.svg",
       "secondaryImage": "/images/watches/vk-nocturne-noir-34-tilt.svg",
       "galleryImages": [
@@ -2172,12 +1965,10 @@
         "productWeightGrams": 61,
         "wristSizeMinMm": 130,
         "wristSizeMaxMm": 185,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Nocturne Noir 34 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Minimal Collection",
@@ -2196,8 +1987,6 @@
           "dialColour": "Black Sunburst",
           "strapColour": "Black",
           "strapMaterial": "Suede Calfskin",
-          "price": 34500,
-          "stock": 10,
           "imageUrls": [
             "/images/watches/vk-nocturne-noir-34-front.svg"
           ]
@@ -2209,15 +1998,11 @@
           "dialColour": "Midnight Blue",
           "strapColour": "Navy",
           "strapMaterial": "Suede Calfskin",
-          "price": 34500,
-          "stock": 10,
           "imageUrls": [
             "/images/watches/vk-nocturne-noir-34-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -2226,7 +2011,7 @@
       "slug": "vk-equinox-gmt-40",
       "title": "VK Equinox GMT 40",
       "subtitle": "Dual Time | Teal Dial | Crimson Bezel",
-      "description": "For the perpetually in transit. A fourth hand sweeps the 24-hour scale, keeping home within sight wherever you land. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "For the perpetually in transit. A fourth hand sweeps the 24-hour scale, keeping home within sight wherever you land. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "40mm automatic GMT tracking two time zones at a glance.",
       "collectionSlug": "the-automatic-collection",
       "collectionName": "The Automatic Collection",
@@ -2240,14 +2025,10 @@
       "gender": "Unisex",
       "movementType": "Automatic",
       "caseDiameterMm": 40,
-      "price": 64000,
-      "compareAtPrice": 71000,
-      "currency": "INR",
       "isFeatured": true,
       "isNewArrival": true,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 15,
       "primaryImage": "/images/watches/vk-equinox-gmt-40-front.svg",
       "secondaryImage": "/images/watches/vk-equinox-gmt-40-tilt.svg",
       "galleryImages": [
@@ -2305,12 +2086,10 @@
         "productWeightGrams": 136,
         "wristSizeMinMm": 160,
         "wristSizeMaxMm": 220,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Equinox GMT 40 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Automatic Collection",
@@ -2329,9 +2108,6 @@
           "dialColour": "Deep Teal",
           "strapColour": "Brushed Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 64000,
-          "compareAtPrice": 71000,
-          "stock": 7,
           "imageUrls": [
             "/images/watches/vk-equinox-gmt-40-front.svg"
           ]
@@ -2343,16 +2119,11 @@
           "dialColour": "Carbon Black",
           "strapColour": "Brushed Silver",
           "strapMaterial": "Solid Stainless Steel Link",
-          "price": 64000,
-          "compareAtPrice": 71000,
-          "stock": 7,
           "imageUrls": [
             "/images/watches/vk-equinox-gmt-40-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -2361,7 +2132,7 @@
       "slug": "vk-atlas-slate-36",
       "title": "VK Atlas Slate 36",
       "subtitle": "Titanium | Slate Dial | Everyday",
-      "description": "Quiet architecture in titanium and slate. Atlas disappears on the wrist and appears exactly when you need it. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "Quiet architecture in titanium and slate. Atlas disappears on the wrist and appears exactly when you need it. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "36mm featherweight titanium everyday watch.",
       "collectionSlug": "the-minimal-collection",
       "collectionName": "The Minimal Collection",
@@ -2375,14 +2146,10 @@
       "gender": "Unisex",
       "movementType": "Quartz",
       "caseDiameterMm": 36,
-      "price": 18900,
-      "compareAtPrice": 22000,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": false,
       "isBestseller": true,
       "isLimitedEdition": false,
-      "stock": 40,
       "primaryImage": "/images/watches/vk-atlas-slate-36-front.svg",
       "secondaryImage": "/images/watches/vk-atlas-slate-36-tilt.svg",
       "galleryImages": [
@@ -2440,12 +2207,10 @@
         "productWeightGrams": 65,
         "wristSizeMinMm": 145,
         "wristSizeMaxMm": 205,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Atlas Slate 36 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Minimal Collection",
@@ -2464,9 +2229,6 @@
           "dialColour": "Slate Grey",
           "strapColour": "Stone Grey",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 18900,
-          "compareAtPrice": 22000,
-          "stock": 20,
           "imageUrls": [
             "/images/watches/vk-atlas-slate-36-front.svg"
           ]
@@ -2478,16 +2240,11 @@
           "dialColour": "Sandstone",
           "strapColour": "Saddle",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 18900,
-          "compareAtPrice": 22000,
-          "stock": 20,
           "imageUrls": [
             "/images/watches/vk-atlas-slate-36-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     },
@@ -2496,7 +2253,7 @@
       "slug": "vk-halcyon-classic-37",
       "title": "VK Halcyon Classic 37",
       "subtitle": "Rose Gold | Ivory Numerals | Hand-Wound",
-      "description": "A gentle, mid-century silhouette with warm numerals and a hand-wound heart that rewards daily ritual. Finished by hand and protected by an anti-reflective sapphire crystal, it is covered by the VK TIME international warranty.",
+      "description": "A gentle, mid-century silhouette with warm numerals and a hand-wound heart that rewards daily ritual. Finished by hand and protected by an anti-reflective sapphire crystal.",
       "shortDescription": "37mm hand-wound classic with ivory dial in rose gold.",
       "collectionSlug": "the-classic-collection",
       "collectionName": "The Classic Collection",
@@ -2510,13 +2267,10 @@
       "gender": "Unisex",
       "movementType": "Mechanical",
       "caseDiameterMm": 37,
-      "price": 39800,
-      "currency": "INR",
       "isFeatured": false,
       "isNewArrival": false,
       "isBestseller": false,
       "isLimitedEdition": false,
-      "stock": 17,
       "primaryImage": "/images/watches/vk-halcyon-classic-37-front.svg",
       "secondaryImage": "/images/watches/vk-halcyon-classic-37-tilt.svg",
       "galleryImages": [
@@ -2574,12 +2328,10 @@
         "productWeightGrams": 67,
         "wristSizeMinMm": 145,
         "wristSizeMaxMm": 205,
-        "warrantyYears": 5,
         "packageContents": [
           "VK Halcyon Classic 37 Timepiece",
           "VK TIME Presentation Box",
-          "Certificate of Authenticity",
-          "5-Year International Warranty Booklet"
+          "Certificate of Authenticity"
         ],
         "careInstructions": "Wipe with a soft microfibre cloth. Check seals every 24 months.",
         "collection": "The Classic Collection",
@@ -2598,8 +2350,6 @@
           "dialColour": "Ivory",
           "strapColour": "Honey Tan",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 39800,
-          "stock": 8,
           "imageUrls": [
             "/images/watches/vk-halcyon-classic-37-front.svg"
           ]
@@ -2611,15 +2361,11 @@
           "dialColour": "British Green",
           "strapColour": "Dark Brown",
           "strapMaterial": "Full-Grain Italian Leather",
-          "price": 39800,
-          "stock": 8,
           "imageUrls": [
             "/images/watches/vk-halcyon-classic-37-alt.svg"
           ]
         }
       ],
-      "rating": 4.9,
-      "reviewCount": 0,
       "createdAt": "2026-11-25T16:07:03.726Z",
       "updatedAt": "2026-11-25T16:07:03.726Z"
     }
@@ -2648,7 +2394,7 @@
       "slug": "finding-your-ideal-wrist-proportions",
       "title": "Proportion & Presence: Finding Your Ideal Case Diameter",
       "excerpt": "Why case diameter is only half the story. The subtle interplay between lug-to-lug distance, bezel thickness, and wrist curvature.",
-      "content": "When purchasing a fine timepiece, many enthusiasts focus exclusively on case diameter—typically choosing between 38mm, 40mm, or 42mm. However, in luxury watchmaking, the most critical dimension determining comfort and aesthetic elegance is the 'lug-to-lug' measurement.\n\nThe lug-to-lug distance is the total length from the tip of the upper strap attachment to the bottom. If the lugs extend past the perimeter of your wrist bone, the watch will feel perched rather than settled. Conversely, a 42mm chronograph with sharply downward-curving lugs and a 48mm span can wear more comfortably on a 165mm wrist than a 39mm watch with flat, elongated 51mm lugs.\n\nAt VK TIME, every model undergoes ergonomic contour modelling. Notice how the lugs of the Sovereign and Monolith taper downward by 14 degrees, allowing the case to cradle the wrist and sit flush under a bespoke shirt cuff.",
+      "content": "When choosing a fine timepiece, many enthusiasts focus exclusively on case diameter—typically choosing between 38mm, 40mm, or 42mm. However, in luxury watchmaking, the most critical dimension determining comfort and aesthetic elegance is the 'lug-to-lug' measurement.\n\nThe lug-to-lug distance is the total length from the tip of the upper strap attachment to the bottom. If the lugs extend past the perimeter of your wrist bone, the watch will feel perched rather than settled. Conversely, a 42mm chronograph with sharply downward-curving lugs and a 48mm span can wear more comfortably on a 165mm wrist than a 39mm watch with flat, elongated 51mm lugs.\n\nAt VK TIME, every model undergoes ergonomic contour modelling. Notice how the lugs of the Sovereign and Monolith taper downward by 14 degrees, allowing the case to cradle the wrist and sit flush under a bespoke shirt cuff.",
       "author": "Vikramaditya K., Creative Director",
       "readingTimeMinutes": 5,
       "category": "Style Guide",
@@ -2729,24 +2475,6 @@
         "Service"
       ],
       "publishedAt": "2026-11-25T16:07:03.726Z"
-    }
-  ],
-  "coupons": [
-    {
-      "code": "WELCOMEVK",
-      "description": "10% Welcome privilege on your first VK TIME timepiece",
-      "discountPercent": 10,
-      "minOrderValue": 20000,
-      "validUntil": "2028-12-31T00:00:00.000Z",
-      "isActive": true
-    },
-    {
-      "code": "HOROLOGY5000",
-      "description": "Flat ₹5,000 off on luxury automatic collections above ₹40,000",
-      "discountAmount": 5000,
-      "minOrderValue": 40000,
-      "validUntil": "2028-12-31T00:00:00.000Z",
-      "isActive": true
     }
   ]
 }

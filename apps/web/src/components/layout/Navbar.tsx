@@ -1,12 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Search, Heart, ShoppingBag, SlidersHorizontal, Menu, X, User } from 'lucide-react';
+import { Search, SlidersHorizontal, Menu, X } from 'lucide-react';
 import { VkLogo } from '../common/VkLogo';
 import { MegaMenu } from './MegaMenu';
-import { useCartStore } from '../../stores/useCartStore';
-import { useWishlistStore } from '../../stores/useWishlistStore';
 import { useCompareStore } from '../../stores/useCompareStore';
-import { useAuthStore } from '../../stores/useAuthStore';
 
 interface NavbarProps {
   onOpenSearch: () => void;
@@ -18,11 +15,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
 
-  const cartCount = useCartStore((s) => s.getItemCount());
-  const toggleCart = useCartStore((s) => s.toggleCart);
-  const wishlistCount = useWishlistStore((s) => s.items.length);
   const compareCount = useCompareStore((s) => s.watches.length);
-  const { isAuthenticated, user } = useAuthStore();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -48,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
   }, [location.pathname]);
 
   const navLinks = [
-    { label: 'Shop', path: '/shop', hasMega: true },
+    { label: 'Watches', path: '/shop', hasMega: true },
     { label: 'Collections', path: '/collections' },
     { label: 'Men', path: '/men' },
     { label: 'Women', path: '/women' },
@@ -61,7 +54,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
     <>
       {/* Top Announcement Bar */}
       <div className="bg-charcoal text-pure text-[11px] tracking-widest uppercase py-2 px-4 text-center font-light border-b border-graphite/30 relative z-50">
-        <span>Complimentary Insured Delivery Worldwide &bull; 5-Year Master Horology Warranty</span>
+        <span>VK TIME &bull; Time, Perfected</span>
       </div>
 
       {/* Main Navigation Bar */}
@@ -138,43 +131,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
                 </span>
               )}
             </Link>
-
-            {/* Wishlist */}
-            <Link
-              to="/wishlist"
-              className="p-1.5 hover:text-gold transition-colors relative"
-              aria-label="Wishlist"
-            >
-              <Heart className="w-4 h-4" />
-              {wishlistCount > 0 && (
-                <span className="absolute -top-1 -right-1 bg-gold text-pure text-[9px] font-medium w-4 h-4 rounded-full flex items-center justify-center">
-                  {wishlistCount}
-                </span>
-              )}
-            </Link>
-
-            {/* Account */}
-            <Link
-              to={isAuthenticated ? '/account' : '/login'}
-              className="p-1.5 hover:text-gold transition-colors"
-              aria-label="Customer Account"
-            >
-              <User className="w-4 h-4" />
-            </Link>
-
-            {/* Shopping Bag with animated count */}
-            <button
-              onClick={toggleCart}
-              className="p-1.5 hover:text-gold transition-colors relative flex items-center"
-              aria-label="Shopping Bag"
-            >
-              <ShoppingBag className="w-4 h-4" />
-              {cartCount > 0 && (
-                <span className="absolute -top-1 -right-1.5 bg-charcoal text-pure text-[9px] font-medium w-4 h-4 rounded-full flex items-center justify-center animate-in zoom-in-75">
-                  {cartCount}
-                </span>
-              )}
-            </button>
           </div>
         </div>
 
@@ -222,8 +178,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
 
           <div className="pt-8 border-t border-platinum space-y-4">
             <div className="flex items-center justify-between text-xs text-silver">
-              <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>Concierge Contact</Link>
-              <Link to="/track-order" onClick={() => setMobileMenuOpen(false)}>Order Tracking</Link>
+              <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>Contact</Link>
             </div>
             <div className="text-[11px] text-graphite text-center">
               VK TIME &bull; Geneva &bull; Mumbai &bull; London

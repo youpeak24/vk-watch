@@ -14,22 +14,16 @@ export interface CatalogueProduct {
   gender: string;
   movementType: string;
   caseDiameterMm: number;
-  price: number;
-  compareAtPrice?: number;
-  currency: string;
   isFeatured: boolean;
   isNewArrival: boolean;
   isBestseller: boolean;
   isLimitedEdition: boolean;
   editionLimit?: number;
-  stock: number;
   primaryImage: string;
   secondaryImage: string;
   galleryImages: string[];
   specifications: Record<string, any>;
   variants: Array<Record<string, any>>;
-  rating: number;
-  reviewCount: number;
   createdAt: string;
   updatedAt: string;
 }
@@ -71,8 +65,6 @@ export function queryCatalogueProducts(params: URLSearchParams) {
   const collection = params.get('collection');
   const gender = params.get('gender');
   const movementType = params.get('movementType');
-  const minPrice = params.get('minPrice');
-  const maxPrice = params.get('maxPrice');
   const sort = params.get('sort');
   const search = params.get('search');
   const isFeatured = params.get('isFeatured');
@@ -93,14 +85,6 @@ export function queryCatalogueProducts(params: URLSearchParams) {
   if (movementType && movementType !== 'All') {
     list = list.filter((p) => p.movementType === movementType);
   }
-  if (minPrice) {
-    const min = parseFloat(minPrice);
-    if (!Number.isNaN(min)) list = list.filter((p) => p.price >= min);
-  }
-  if (maxPrice) {
-    const max = parseFloat(maxPrice);
-    if (!Number.isNaN(max)) list = list.filter((p) => p.price <= max);
-  }
   if (isFeatured === 'true') list = list.filter((p) => p.isFeatured);
   if (isNewArrival === 'true') list = list.filter((p) => p.isNewArrival);
   if (isBestseller === 'true') list = list.filter((p) => p.isBestseller);
@@ -117,9 +101,7 @@ export function queryCatalogueProducts(params: URLSearchParams) {
     );
   }
 
-  if (sort === 'price_asc') list.sort((a, b) => a.price - b.price);
-  else if (sort === 'price_desc') list.sort((a, b) => b.price - a.price);
-  else if (sort === 'bestsellers') list.sort((a, b) => Number(b.isBestseller) - Number(a.isBestseller));
+  if (sort === 'newest') list.sort((a, b) => Number(b.isNewArrival) - Number(a.isNewArrival));
 
   const totalCount = list.length;
   const start = (page - 1) * limit;
@@ -144,11 +126,10 @@ export function getCatalogueComparison(slugsParam: string): CatalogueProduct[] {
 
 export function scoreWatchFinder(body: {
   gender?: string;
-  budget?: [number, number];
   movementType?: string;
   strapMaterial?: string;
 }) {
-  const { gender, budget, movementType, strapMaterial } = body || {};
+  const { gender, movementType, strapMaterial } = body || {};
   const scored = data.products.map((p) => {
     let score = 0;
     const reasons: string[] = [];
@@ -160,10 +141,6 @@ export function scoreWatchFinder(body: {
     if (movementType && movementType !== 'Any' && p.movementType.toLowerCase() === movementType.toLowerCase()) {
       score += 30;
       reasons.push(`Features your desired ${p.movementType} movement.`);
-    }
-    if (Array.isArray(budget) && budget.length === 2 && p.price >= budget[0] && p.price <= budget[1]) {
-      score += 25;
-      reasons.push('Directly matches your designated investment bracket.');
     }
     if (strapMaterial && String(p.specifications?.strapMaterial || '').toLowerCase().includes(strapMaterial.toLowerCase())) {
       score += 20;
@@ -200,37 +177,4 @@ export function getCatalogueJournal(): CatalogueArticle[] {
 
 export function getCatalogueJournalBySlug(slug: string): CatalogueArticle | null {
   return data.journal.find((a) => a.slug === slug) || null;
-}
-
-export function buildCataloguePromptText(): string {
-  const rows = data.products.map((p) => {
-    const flags = [
-      p.isBestseller && 'bestseller',
-      p.isNewArrival && 'new',
-      p.isLimitedEdition && `limited${p.editionLimit ? ` ${p.editionLimit}pcs` : ''}`,
-    ]
-      .filter(Boolean)
-      .join(',');
-    const stock = p.stock <= 0 ? 'sold out' : p.stock <= 5 ? 'low stock' : 'in stock';
-    const dials = p.variants.map((v) => v.dialColour).join('/') || '-';
-    return [
-      p.slug,
-      p.title,
-      p.gender,
-      p.movementType,
-      `${p.caseDiameterMm}mm`,
-      `₹${p.price.toLocaleString('en-IN')}`,
-      p.collectionName.replace(/^The | Collection$/g, ''),
-      p.specifications?.strapMaterial ?? '-',
-      p.specifications ? `${p.specifications.waterResistanceMeters}m` : '-',
-      dials,
-      stock,
-      flags || '-',
-    ].join('|');
-  });
-
-  return [
-    'slug|name|gender|movement|case|price|collection|strap|water|dials|stock|tags',
-    ...rows,
-  ].join('\n');
 }

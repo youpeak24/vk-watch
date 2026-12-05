@@ -9,7 +9,7 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- 2. SHOP -->
+  <!-- 2. WATCHES -->
   <url>
     <loc>https://vktime.in/shop</loc>
     <changefreq>daily</changefreq>
@@ -32,11 +32,6 @@
   </url>
   <url>
     <loc>https://vktime.in/new-arrivals</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vktime.in/bestsellers</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -481,7 +476,7 @@
     </image:image>
   </url>
 
-  <!-- 5. BRAND AND CUSTOMER GUIDES -->
+  <!-- 5. BRAND AND GUIDES -->
   <url>
     <loc>https://vktime.in/about</loc>
     <changefreq>monthly</changefreq>
@@ -508,11 +503,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://vktime.in/warranty</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://vktime.in/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -524,16 +514,6 @@
   </url>
 
   <!-- 6. POLICIES -->
-  <url>
-    <loc>https://vktime.in/shipping-policy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://vktime.in/return-policy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
   <url>
     <loc>https://vktime.in/privacy-policy</loc>
     <changefreq>yearly</changefreq>

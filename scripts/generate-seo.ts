@@ -5,18 +5,13 @@
  * The website address comes from apps/web/site.config.json.
  * A SITE_URL environment variable overrides it (e.g. for a staging copy).
  *
- * Pages come from the database; if it is unreachable, from the seed catalogue.
+ * Pages come from apps/web/src/data/catalogue.json.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { createRequire } from 'node:module';
 
 const root = resolve(__dirname, '..');
 const publicDir = join(root, 'apps', 'web', 'public');
-const apiRequire = createRequire(join(root, 'apps', 'api', 'package.json'));
-const dotenv = apiRequire('dotenv') as typeof import('dotenv');
-
-const readEnv = (path: string) => (existsSync(path) ? dotenv.parse(readFileSync(path)) : {});
 
 /* ------------------------------ Site address ------------------------------ */
 function toOrigin(value: string): string {
@@ -46,71 +41,19 @@ interface Content {
   collections: Item[];
   products: Array<Item & { collection?: string }>;
   articles: Item[];
-  source: string;
 }
 
-const parseList = (json: string): string[] => {
-  try {
-    const list = JSON.parse(json || '[]');
-    return Array.isArray(list) ? list : [];
-  } catch {
-    return [];
-  }
-};
-
-async function fromDatabase(): Promise<Content> {
-  const apiEnv = readEnv(join(root, 'apps', 'api', '.env'));
-  process.env.DATABASE_URL ||= apiEnv.DATABASE_URL;
-  if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is not set');
-
-  const { prisma } = await import('../apps/api/src/config/prisma');
-  try {
-    const [collections, products, articles] = await Promise.all([
-      prisma.collection.findMany({ orderBy: { name: 'asc' } }),
-      prisma.product.findMany({ orderBy: { title: 'asc' }, include: { collection: true } }),
-      prisma.journalArticle.findMany({ orderBy: { publishedAt: 'desc' } }),
-    ]);
-    if (!products.length) throw new Error('the database has no products');
-
-    return {
-      source: 'database',
-      collections: collections.map((c) => ({ slug: c.slug, name: c.name, images: [c.heroImage], updated: c.updatedAt })),
-      products: products.map((p) => ({
-        slug: p.slug,
-        name: p.title,
-        collection: p.collection?.slug,
-        images: [p.primaryImage, ...parseList(p.galleryImages)],
-        updated: p.updatedAt,
-      })),
-      articles: articles.map((a) => ({ slug: a.slug, name: a.title, images: [a.coverImage], updated: a.publishedAt })),
-    };
-  } finally {
-    await prisma.$disconnect();
-  }
-}
-
-async function fromSeed(): Promise<Content> {
-  const seed = await import('../apps/api/src/seed');
-  const catalog = await import('../apps/api/src/catalog');
-
+function readCatalogue(): Content {
+  const data = JSON.parse(readFileSync(join(root, 'apps', 'web', 'src', 'data', 'catalogue.json'), 'utf8'));
   return {
-    source: 'seed catalogue',
-    collections: seed.seedCollections.map((c) => ({
-      slug: c.slug,
-      name: c.name,
-      images: [catalog.collectionArtwork(c.slug).heroImage],
-    })),
-    products: [...seed.seedProducts, ...catalog.extraProducts].map(catalog.withArtwork).map((p) => ({
+    collections: data.collections.map((c: any) => ({ slug: c.slug, name: c.name, images: [c.heroImage] })),
+    products: data.products.map((p: any) => ({
       slug: p.slug,
       name: p.title,
       collection: p.collectionSlug,
-      images: [p.primaryImage, ...parseList(p.galleryImages)],
+      images: [p.primaryImage, ...p.galleryImages],
     })),
-    articles: [...seed.seedJournal, ...catalog.extraJournal].map((a) => ({
-      slug: a.slug,
-      name: a.title,
-      images: [catalog.journalArtwork[a.slug] ?? a.coverImage],
-    })),
+    articles: data.journal.map((a: any) => ({ slug: a.slug, name: a.title, images: [a.coverImage] })),
   };
 }
 
@@ -158,9 +101,9 @@ function buildSitemap(site: string, content: Content): { xml: string; count: num
     comment('1. HOME'),
     entry('/', '1.0', 'daily'),
     '',
-    comment('2. SHOP'),
+    comment('2. WATCHES'),
     entry('/shop', '0.9', 'daily'),
-    ...['/men', '/women', '/unisex', '/new-arrivals', '/bestsellers', '/limited-edition'].map((p) =>
+    ...['/men', '/women', '/unisex', '/new-arrivals', '/limited-edition'].map((p) =>
       entry(p, '0.8', 'weekly')
     ),
     '',
@@ -189,13 +132,13 @@ function buildSitemap(site: string, content: Content): { xml: string; count: num
       entry(slugPath('/journal', a.slug), '0.5', 'monthly', { updated: a.updated, images: a.images })
     ),
     '',
-    comment('5. BRAND AND CUSTOMER GUIDES'),
-    ...['/about', '/craftsmanship', '/watch-finder', '/size-guide', '/watch-care', '/warranty', '/faq', '/contact'].map(
+    comment('5. BRAND AND GUIDES'),
+    ...['/about', '/craftsmanship', '/watch-finder', '/size-guide', '/watch-care', '/faq', '/contact'].map(
       (p) => entry(p, '0.5', 'monthly')
     ),
     '',
     comment('6. POLICIES'),
-    ...['/shipping-policy', '/return-policy', '/privacy-policy', '/terms'].map((p) => entry(p, '0.3', 'yearly')),
+    ...['/privacy-policy', '/terms'].map((p) => entry(p, '0.3', 'yearly')),
     '',
     '</urlset>',
     ''
@@ -211,56 +154,20 @@ const buildRobots = (site: string) => `# VK TIME - robots.txt
 User-agent: *
 Allow: /
 
-# Admin panel
-Disallow: /admin
-
-# Personal and checkout pages (nothing useful for search results)
-Disallow: /account
-Disallow: /login
-Disallow: /register
-Disallow: /forgot-password
-Disallow: /reset-password
-Disallow: /cart
-Disallow: /checkout
-Disallow: /order-success
-Disallow: /track-order
-Disallow: /wishlist
 Disallow: /compare
 Disallow: /search
-
-# Private API routes. Product, collection and journal APIs stay open,
-# because search engines need them to render the pages.
-Disallow: /api/admin
-Disallow: /api/auth
-Disallow: /api/account
-Disallow: /api/orders
-Disallow: /api/checkout
-Disallow: /api/chat
 
 Sitemap: ${site}/sitemap.xml
 `;
 
 /* ----------------------------------- Run ---------------------------------- */
-async function main() {
+function main() {
   const site = resolveSiteUrl();
-
-  let content: Content;
-  try {
-    content = await fromDatabase();
-  } catch (error) {
-    const reason = error instanceof Error ? error.message.trim().split('\n').pop() : String(error);
-    console.warn(`Database not used (${reason}). Falling back to the seed catalogue.`);
-    content = await fromSeed();
-  }
-
-  const { xml, count } = buildSitemap(site, content);
+  const { xml, count } = buildSitemap(site, readCatalogue());
   writeFileSync(join(publicDir, 'sitemap.xml'), xml);
   writeFileSync(join(publicDir, 'robots.txt'), buildRobots(site));
 
-  console.log(`SEO files written: ${count} pages from the ${content.source} for ${site}`);
+  console.log(`SEO files written: ${count} pages for ${site}`);
 }
 
-main().catch((error) => {
-  console.error('Could not generate SEO files:', error instanceof Error ? error.message : error);
-  process.exit(1);
-});
+main();

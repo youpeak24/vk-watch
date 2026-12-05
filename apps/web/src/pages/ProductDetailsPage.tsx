@@ -1,13 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import {
-  Heart,
   SlidersHorizontal,
-  ShoppingBag,
-  ShieldCheck,
-  Truck,
-  RotateCcw,
-  Check,
   ChevronDown,
   Maximize2,
   X,
@@ -15,8 +9,6 @@ import {
 } from 'lucide-react';
 import { apiRequest } from '../services/api';
 import { WatchProduct } from '@vk-time/shared';
-import { useCartStore } from '../stores/useCartStore';
-import { useWishlistStore } from '../stores/useWishlistStore';
 import { useCompareStore } from '../stores/useCompareStore';
 import { ProductCard } from '../components/product/ProductCard';
 import { motion } from 'framer-motion';
@@ -24,19 +16,15 @@ import { createPortal } from 'react-dom';
 
 export const ProductDetailsPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const [product, setProduct] = useState<WatchProduct | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedImage, setSelectedImage] = useState<string>('');
   const [fullscreenImage, setFullscreenImage] = useState<string | null>(null);
   const [selectedDial, setSelectedDial] = useState<string>('');
   const [selectedStrap, setSelectedStrap] = useState<string>('');
-  const [quantity, setQuantity] = useState(1);
   const [specsExpanded, setSpecsExpanded] = useState(false);
   const [relatedProducts, setRelatedProducts] = useState<WatchProduct[]>([]);
 
-  const addItem = useCartStore((s) => s.addItem);
-  const { isInWishlist, toggleWishlist } = useWishlistStore();
   const { isInCompare, addWatch, removeWatch } = useCompareStore();
 
   useEffect(() => {
@@ -91,22 +79,8 @@ export const ProductDetailsPage: React.FC = () => {
   const allImages = Array.from(
     new Set([product.primaryImage, product.secondaryImage, ...(product.galleryImages || [])].filter(Boolean))
   );
-  const isFavorited = isInWishlist(product.id);
   const isCompared = isInCompare(product.id);
   const specs = product.specifications;
-
-  const handleAddToCart = () => {
-    addItem(product, {
-      dialColour: selectedDial,
-      strapMaterial: selectedStrap,
-      quantity,
-    });
-  };
-
-  const handleBuyNow = () => {
-    handleAddToCart();
-    navigate('/checkout');
-  };
 
   return (
     <div className="w-full bg-pure/80 text-charcoal pb-24">
@@ -164,7 +138,7 @@ export const ProductDetailsPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Column: Horological Purchase Presentation */}
+        {/* Right Column: Model Presentation */}
         <div className="lg:col-span-5 space-y-6">
           <div className="space-y-1.5 border-b border-platinum pb-6">
             <div className="flex justify-between items-start">
@@ -175,17 +149,6 @@ export const ProductDetailsPage: React.FC = () => {
             </div>
             <h1 className="font-serif-luxury text-3xl sm:text-4xl text-charcoal">{product.title}</h1>
             <p className="text-xs text-graphite/80 font-light">{product.subtitle}</p>
-            <div className="pt-2 flex items-baseline gap-4">
-              <span className="font-serif-luxury text-3xl font-medium text-charcoal">
-                ₹{product.price.toLocaleString('en-IN')}
-              </span>
-              {product.compareAtPrice && product.compareAtPrice > product.price && (
-                <span className="text-sm text-silver line-through">
-                  ₹{product.compareAtPrice.toLocaleString('en-IN')}
-                </span>
-              )}
-              <span className="text-[11px] text-silver font-light">Taxes inclusive &bull; Insured Delivery</span>
-            </div>
           </div>
 
           <p className="text-xs text-graphite leading-relaxed font-light">{product.description}</p>
@@ -216,88 +179,21 @@ export const ProductDetailsPage: React.FC = () => {
                 </div>
               </div>
             )}
-
-            {/* Quantity Selector */}
-            <div className="space-y-2">
-              <label className="text-xs font-medium text-charcoal block">Quantity</label>
-              <div className="flex items-center border border-platinum w-fit rounded-sm">
-                <button
-                  onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                  className="px-3 py-1.5 text-sm hover:bg-porcelain text-charcoal transition-colors"
-                >
-                  -
-                </button>
-                <span className="px-4 py-1.5 text-xs font-medium">{quantity}</span>
-                <button
-                  onClick={() => setQuantity(Math.min(product.stock, quantity + 1))}
-                  className="px-3 py-1.5 text-sm hover:bg-porcelain text-charcoal transition-colors"
-                >
-                  +
-                </button>
-              </div>
-            </div>
           </div>
 
-          {/* Action CTAs: Add to Cart, Buy Now, Wishlist, Compare */}
-          <div className="space-y-3 pt-4 border-t border-platinum">
-            <div className="flex gap-3">
-              <button
-                onClick={handleAddToCart}
-                className="flex-1 py-3.5 bg-charcoal text-pure text-xs uppercase tracking-luxury font-medium hover:bg-gold transition-colors duration-300 flex items-center justify-center gap-2 shadow-sm"
-              >
-                <ShoppingBag className="w-4 h-4" />
-                <span>Add to Bag</span>
-              </button>
-
-              <button
-                onClick={handleBuyNow}
-                className="flex-1 py-3.5 bg-pure border border-charcoal text-charcoal text-xs uppercase tracking-luxury font-medium hover:bg-charcoal hover:text-pure transition-colors duration-300"
-              >
-                Acquire Now
-              </button>
-            </div>
-
-            <div className="flex gap-3">
-              <button
-                onClick={() => toggleWishlist(product)}
-                className={`flex-1 py-2.5 border rounded-sm text-xs flex items-center justify-center gap-2 transition-colors ${
-                  isFavorited
-                    ? 'border-gold text-gold bg-gold/5'
-                    : 'border-platinum text-graphite hover:border-charcoal'
-                }`}
-              >
-                <Heart className={`w-3.5 h-3.5 ${isFavorited ? 'fill-current' : ''}`} />
-                <span>{isFavorited ? 'Saved to Wishlist' : 'Add to Wishlist'}</span>
-              </button>
-
-              <button
-                onClick={() => (isCompared ? removeWatch(product.id) : addWatch(product))}
-                className={`flex-1 py-2.5 border rounded-sm text-xs flex items-center justify-center gap-2 transition-colors ${
-                  isCompared
-                    ? 'border-charcoal bg-porcelain text-charcoal font-medium'
-                    : 'border-platinum text-graphite hover:border-charcoal'
-                }`}
-              >
-                <SlidersHorizontal className="w-3.5 h-3.5" />
-                <span>{isCompared ? 'In Comparison' : 'Compare Model'}</span>
-              </button>
-            </div>
-          </div>
-
-          {/* Commercial Trust Pillars */}
-          <div className="pt-4 border-t border-platinum space-y-2.5 text-xs text-graphite font-light">
-            <div className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-gold flex-shrink-0" />
-              <span>5-Year International Mechanical Warranty</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Truck className="w-4 h-4 text-gold flex-shrink-0" />
-              <span>Complimentary Armoured Express Transit</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <RotateCcw className="w-4 h-4 text-gold flex-shrink-0" />
-              <span>14-Day Complimentary Concierge Returns</span>
-            </div>
+          {/* Compare */}
+          <div className="pt-4 border-t border-platinum">
+            <button
+              onClick={() => (isCompared ? removeWatch(product.id) : addWatch(product))}
+              className={`w-full py-2.5 border rounded-sm text-xs flex items-center justify-center gap-2 transition-colors ${
+                isCompared
+                  ? 'border-charcoal bg-porcelain text-charcoal font-medium'
+                  : 'border-platinum text-graphite hover:border-charcoal'
+              }`}
+            >
+              <SlidersHorizontal className="w-3.5 h-3.5" />
+              <span>{isCompared ? 'In Comparison' : 'Compare Model'}</span>
+            </button>
           </div>
         </div>
       </div>
@@ -458,21 +354,6 @@ export const ProductDetailsPage: React.FC = () => {
           </div>
         </section>
       )}
-
-      {/* Sticky Mobile Add-to-Cart Bar */}
-      <div className="fixed bottom-0 inset-x-0 bg-pure/95 border-t border-platinum p-4 z-40 lg:hidden flex items-center justify-between shadow-2xl">
-        <div>
-          <p className="font-serif-luxury text-lg text-charcoal line-clamp-1">{product.title}</p>
-          <p className="text-xs font-medium text-gold">₹{product.price.toLocaleString('en-IN')}</p>
-        </div>
-        <button
-          onClick={handleAddToCart}
-          className="px-6 py-2.5 bg-charcoal text-pure text-xs uppercase tracking-luxury font-medium hover:bg-gold transition-colors flex items-center gap-1.5 shadow-sm"
-        >
-          <ShoppingBag className="w-3.5 h-3.5" />
-          <span>Add to Bag</span>
-        </button>
-      </div>
 
       {/* Fullscreen Image Lightbox Modal */}
       {fullscreenImage && createPortal(

@@ -11,8 +11,6 @@ const ribbon = [
   'Swiss & In-House Calibres',
   '316L & 904L Steel',
   'Vegetable-Tanned Leather',
-  '5-Year Warranty',
-  'Insured Worldwide Delivery',
   'Numbered Editions',
 ];
 
@@ -137,13 +135,13 @@ const promises = [
     watch: 'vk-sovereign-automatic-40',
   },
   {
-    title: 'Insured To Your Door',
-    copy: 'Tamper-evident, fully insured delivery with live order tracking from atelier to wrist.',
+    title: 'Protected By Sapphire',
+    copy: 'Sapphire crystal resists everyday scratches and keeps the dial clear for years of wear.',
     watch: 'vk-celeste-rose-30',
   },
   {
-    title: 'Covered For Five Years',
-    copy: 'An international movement warranty, with servicing guidance from our concierge desk.',
+    title: 'Made To Be Serviced',
+    copy: 'Mechanical calibres can be cleaned, lubricated and regulated by a qualified watchmaker.',
     watch: 'vk-navigator-diver-44',
   },
 ];

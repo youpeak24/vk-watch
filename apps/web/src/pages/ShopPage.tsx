@@ -20,8 +20,6 @@ export const ShopPage: React.FC = () => {
   const selectedMovement = searchParams.get('movementType') || 'All';
   const selectedCollection = searchParams.get('collection') || 'All';
   const selectedSort = searchParams.get('sort') || 'featured';
-  const minPrice = searchParams.get('minPrice') || '';
-  const maxPrice = searchParams.get('maxPrice') || '';
   const searchQuery = searchParams.get('search') || '';
 
   useEffect(() => {
@@ -64,8 +62,6 @@ export const ShopPage: React.FC = () => {
     selectedGender !== 'All' ||
     selectedMovement !== 'All' ||
     selectedCollection !== 'All' ||
-    minPrice !== '' ||
-    maxPrice !== '' ||
     searchQuery !== '';
 
   return (
@@ -106,9 +102,6 @@ export const ShopPage: React.FC = () => {
               >
                 <option value="featured">Curated & Featured</option>
                 <option value="newest">New Releases</option>
-                <option value="bestsellers">Bestselling Timepieces</option>
-                <option value="price_asc">Price: Low to High</option>
-                <option value="price_desc">Price: High to Low</option>
               </select>
             </div>
 
@@ -208,27 +201,6 @@ export const ShopPage: React.FC = () => {
                 </label>
               ))}
             </div>
-
-            {/* Price Filter */}
-            <div className="space-y-3">
-              <p className="text-[10px] uppercase tracking-ultra text-silver font-medium">Price Range (INR)</p>
-              <div className="grid grid-cols-2 gap-2 text-xs">
-                <input
-                  type="number"
-                  placeholder="Min ₹"
-                  value={minPrice}
-                  onChange={(e) => updateFilter('minPrice', e.target.value)}
-                  className="p-1.5 border border-platinum bg-porcelain rounded-sm focus:outline-none"
-                />
-                <input
-                  type="number"
-                  placeholder="Max ₹"
-                  value={maxPrice}
-                  onChange={(e) => updateFilter('maxPrice', e.target.value)}
-                  className="p-1.5 border border-platinum bg-porcelain rounded-sm focus:outline-none"
-                />
-              </div>
-            </div>
           </aside>
 
           {/* Product Grid / List */}
@@ -247,7 +219,7 @@ export const ShopPage: React.FC = () => {
               <div className="text-center py-24 bg-pure border border-platinum rounded-sm p-8 space-y-4">
                 <h3 className="font-serif-luxury text-2xl text-charcoal">No Timepieces Match Your Filters</h3>
                 <p className="text-xs text-graphite max-w-md mx-auto">
-                  Try broadening your price range, movement calibre, or gender selection to view available models.
+                  Try broadening your movement calibre or gender selection to view available models.
                 </p>
                 <button
                   onClick={clearAllFilters}
@@ -305,9 +277,6 @@ export const ShopPage: React.FC = () => {
                     <p className="text-xs text-silver mt-1">{quickViewProduct.subtitle}</p>
                   </div>
                   <p className="text-xs text-graphite leading-relaxed">{quickViewProduct.shortDescription}</p>
-                  <p className="font-serif-luxury text-2xl text-charcoal">
-                    ₹{quickViewProduct.price.toLocaleString('en-IN')}
-                  </p>
                   <div className="pt-2 flex gap-3">
                     <Link
                       to={`/watch/${quickViewProduct.slug}`}

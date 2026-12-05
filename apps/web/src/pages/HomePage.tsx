@@ -126,7 +126,6 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="pt-4 flex items-center gap-6">
-              <span className="font-serif-luxury text-2xl text-charcoal">₹89,000</span>
               <Link
                 to="/watch/vk-chronos-skeleton-limited-41"
                 className="px-8 py-3.5 bg-charcoal text-pure text-xs uppercase tracking-luxury hover:bg-gold transition-colors duration-300"
@@ -150,7 +149,7 @@ export const HomePage: React.FC = () => {
             <Compass className="w-6 h-6 text-gold-light" />
             <h3 className="font-serif-luxury text-2xl sm:text-3xl">Personalised Watch Finder</h3>
             <p className="text-xs text-pure/70 leading-relaxed font-light">
-              Answer 7 curated questions to discover the exact timepiece tailored to your wrist anatomy, aesthetic taste, and occasion.
+              Answer a few curated questions to discover the exact timepiece tailored to your wrist anatomy, aesthetic taste, and occasion.
             </p>
             <Link
               to="/watch-finder"

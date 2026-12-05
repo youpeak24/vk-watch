@@ -1,9 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Heart, SlidersHorizontal, ShoppingBag, Eye } from 'lucide-react';
+import { SlidersHorizontal, Eye } from 'lucide-react';
 import { WatchProduct } from '@vk-time/shared';
-import { useCartStore } from '../../stores/useCartStore';
-import { useWishlistStore } from '../../stores/useWishlistStore';
 import { useCompareStore } from '../../stores/useCompareStore';
 
 interface ProductCardProps {
@@ -12,11 +10,8 @@ interface ProductCardProps {
 }
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }) => {
-  const addItem = useCartStore((s) => s.addItem);
-  const { isInWishlist, toggleWishlist } = useWishlistStore();
   const { isInCompare, addWatch, removeWatch } = useCompareStore();
 
-  const isFavorited = isInWishlist(product.id);
   const isCompared = isInCompare(product.id);
 
   const handleCompareClick = (e: React.MouseEvent) => {
@@ -26,16 +21,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
     } else {
       addWatch(product);
     }
-  };
-
-  const handleWishlistClick = (e: React.MouseEvent) => {
-    e.preventDefault();
-    toggleWishlist(product);
-  };
-
-  const handleAddToCart = (e: React.MouseEvent) => {
-    e.preventDefault();
-    addItem(product);
   };
 
   return (
@@ -59,20 +44,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
         )}
       </div>
 
-      {/* Floating Action Icons (Wishlist & Compare) */}
+      {/* Floating Action Icon (Compare) */}
       <div className="absolute top-3 right-3 z-10 flex flex-col gap-1.5 opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-        <button
-          onClick={handleWishlistClick}
-          className={`p-2 rounded-full transition-colors shadow-sm ${
-            isFavorited
-              ? 'bg-gold text-pure'
-              : 'bg-pure/90 hover:bg-pure text-charcoal hover:text-gold'
-          }`}
-          aria-label={isFavorited ? 'Remove from wishlist' : 'Add to wishlist'}
-        >
-          <Heart className={`w-3.5 h-3.5 ${isFavorited ? 'fill-current' : ''}`} />
-        </button>
-
         <button
           onClick={handleCompareClick}
           className={`p-2 rounded-full transition-colors shadow-sm ${
@@ -117,13 +90,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
               <span>Quick View</span>
             </button>
           )}
-          <button
-            onClick={handleAddToCart}
-            className="flex-1 py-2 bg-charcoal text-pure text-[10px] uppercase tracking-wider font-medium hover:bg-gold flex items-center justify-center gap-1.5 transition-colors shadow-sm"
-          >
-            <ShoppingBag className="w-3 h-3" />
-            <span>Add to Bag</span>
-          </button>
         </div>
       </Link>
 
@@ -142,29 +108,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
           <p className="text-xs text-graphite/70 line-clamp-1 font-light">
             {product.subtitle}
           </p>
-        </div>
-
-        {/* Pricing and Mobile Add to Bag */}
-        <div className="pt-3 mt-2 border-t border-platinum/50 flex items-center justify-between">
-          <div className="flex items-baseline gap-2">
-            <span className="font-serif-luxury text-base font-medium text-charcoal">
-              ₹{product.price.toLocaleString('en-IN')}
-            </span>
-            {product.compareAtPrice && product.compareAtPrice > product.price && (
-              <span className="text-xs text-silver line-through">
-                ₹{product.compareAtPrice.toLocaleString('en-IN')}
-              </span>
-            )}
-          </div>
-
-          {/* Mobile Cart Trigger */}
-          <button
-            onClick={handleAddToCart}
-            className="sm:hidden p-2 text-charcoal hover:text-gold"
-            aria-label="Add to Bag"
-          >
-            <ShoppingBag className="w-4 h-4" />
-          </button>
         </div>
       </div>
     </div>

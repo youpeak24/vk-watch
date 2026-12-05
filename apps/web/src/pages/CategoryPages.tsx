@@ -106,16 +106,6 @@ export const NewArrivalsPage = () => (
   />
 );
 
-export const BestsellersPage = () => (
-  <CategoryPageTemplate
-    title="Signature Bestsellers"
-    subtitle="Celebrated Icons"
-    description="Our most acquired references, celebrated by connoisseurs for balanced design and chronometer reliability."
-    image="/images/scenes/hero-automatic.svg"
-    queryParam="isBestseller=true"
-  />
-);
-
 export const LimitedEditionPage = () => (
   <CategoryPageTemplate
     title="Limited & Numbered Editions"
@@ -132,7 +122,7 @@ export const SearchPage = () => {
   return (
     <CategoryPageTemplate
       title={`Search Results for "${q}"`}
-      subtitle="Catalog Inquiry"
+      subtitle="Search"
       description={`Displaying all timepiece references matching "${q}".`}
       image="/images/scenes/hero-classic.svg"
       queryParam={`search=${encodeURIComponent(q)}`}

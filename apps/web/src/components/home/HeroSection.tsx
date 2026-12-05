@@ -10,28 +10,24 @@ const featured = [
     slug: 'vk-sovereign-automatic-40',
     name: 'Sovereign Automatic 40',
     detail: 'Calibre VK-801 • Sapphire',
-    price: '₹48,500',
     glow: 'rgba(2,153,247,0.36)',
   },
   {
     slug: 'vk-navigator-diver-44',
     name: 'Navigator Diver 44',
     detail: '300m • Ceramic Bezel',
-    price: '₹58,900',
     glow: 'rgba(66,135,200,0.38)',
   },
   {
     slug: 'vk-chronos-skeleton-limited-41',
     name: 'Chronos Skeleton Limited',
     detail: 'Hand-Wound • 300 Pieces',
-    price: '₹89,000',
     glow: 'rgba(150,150,170,0.45)',
   },
   {
     slug: 'vk-verona-automatic-36',
     name: 'Verona Automatic 36',
     detail: 'Emerald Guilloché • Rose Gold',
-    price: '₹49,500',
     glow: 'rgba(52,150,110,0.35)',
   },
 ];
@@ -125,7 +121,7 @@ export const HeroSection: React.FC = () => {
             {[
               ['28,800', 'Vibrations / Hr'],
               ['904L', 'Oystersteel'],
-              ['5 Years', 'International Warranty'],
+              ['Sapphire', 'Crystal Glass'],
             ].map(([value, label]) => (
               <div key={label}>
                 <p className="font-display font-semibold tracking-tight [font-variant-numeric:lining-nums_tabular-nums] text-xl sm:text-3xl text-charcoal">{value}</p>
@@ -196,7 +192,6 @@ export const HeroSection: React.FC = () => {
                   <p className="font-serif-luxury text-base sm:text-lg text-charcoal leading-tight truncate">{active.name}</p>
                   <div className="flex justify-between items-center gap-3 text-[11px] text-graphite pt-1">
                     <span className="truncate">{active.detail}</span>
-                    <span className="font-medium text-charcoal whitespace-nowrap flex-shrink-0">{active.price}</span>
                   </div>
                 </Link>
               </motion.div>

@@ -15,7 +15,7 @@ interface Question {
 const quizQuestions: Question[] = [
   {
     id: 'gender',
-    title: 'Who are you shopping for?',
+    title: 'Who is the watch for?',
     subtitle: 'Proportions and lug geometry vary by wearer preference.',
     options: [
       { label: "Men's Proportions", value: 'Men', desc: 'Case diameters 39mm - 42mm' },
@@ -32,16 +32,6 @@ const quizQuestions: Question[] = [
       { label: 'Architectural Minimalist', value: 'Minimal', desc: 'Ultra-thin monolithic dial balance' },
       { label: 'Motorsport Chronograph', value: 'Chronograph', desc: 'Dual sub-dials and ceramic tachymeter' },
       { label: 'Skeleton Haute Horlogerie', value: 'Skeleton', desc: 'Exhibition mechanical gears and anglage' },
-    ],
-  },
-  {
-    id: 'budget',
-    title: 'What is your intended investment bracket?',
-    subtitle: 'Configured in Indian National Rupees (INR).',
-    options: [
-      { label: '₹20,000 – ₹35,000', value: [20000, 35000], desc: 'High-precision quartz and minimal dress' },
-      { label: '₹35,000 – ₹55,000', value: [35000, 55000], desc: 'High-beat automatic and mecha-quartz' },
-      { label: '₹55,000 – ₹1,00,000+', value: [55000, 100000], desc: 'Numbered limited editions and hand-finished skeleton' },
     ],
   },
   {
@@ -78,7 +68,7 @@ const quizQuestions: Question[] = [
   },
   {
     id: 'occasion',
-    title: 'What primary occasion are you shopping for?',
+    title: 'What occasion will you mostly wear it for?',
     subtitle: 'The primary environment this timepiece will inhabit.',
     options: [
       { label: 'Executive Boardroom & Business', value: 'business', desc: 'Under-cuff discretion' },
@@ -140,7 +130,7 @@ export const WatchFinderPage: React.FC = () => {
         {/* Header */}
         <PageHero
           compact
-          eyebrow="Curated Horology Consultation"
+          eyebrow="Curated Horology Guide"
           title="Personalised Watch Finder"
           description="Answer a few brief questions to find the VK TIME reference suited to your wrist and lifestyle."
           image="/images/scenes/banner-finder.svg"
@@ -254,7 +244,7 @@ export const WatchFinderPage: React.FC = () => {
                 className="px-4 py-2 border border-platinum hover:border-charcoal text-xs uppercase tracking-wider flex items-center gap-1.5 transition-colors"
               >
                 <RotateCcw className="w-3.5 h-3.5 text-gold" />
-                <span>Retake Consultation</span>
+                <span>Start Again</span>
               </button>
             </div>
 

@@ -1,4 +1,3 @@
-import { useAuthStore } from '../stores/useAuthStore';
 import {
   getCatalogueCollectionBySlug,
   getCatalogueCollections,
@@ -10,78 +9,24 @@ import {
   scoreWatchFinder,
 } from '../data/catalogueService';
 
-export const BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
+function lookup(path: string, params: URLSearchParams, body?: string): unknown {
+  const slugAfter = (prefix: string) => decodeURIComponent(path.slice(prefix.length));
 
-/** Fallback to canonical catalogue JSON only for public read endpoints when /api is unreachable or returns 404. */
-function tryCatalogueFallback<T>(endpoint: string, options: RequestInit): T | null {
-  const method = (options.method || 'GET').toUpperCase();
-  const [path, queryStr = ''] = endpoint.split('?');
-  const params = new URLSearchParams(queryStr);
-
-  if (method === 'GET' && path === '/products') {
-    return queryCatalogueProducts(params) as T;
-  }
-  if (method === 'GET' && path === '/products/compare') {
-    const slugs = params.get('slugs');
-    return (slugs ? getCatalogueComparison(slugs) : []) as T;
-  }
-  if (method === 'POST' && path === '/products/finder') {
-    const body = typeof options.body === 'string' ? JSON.parse(options.body) : {};
-    return scoreWatchFinder(body) as T;
-  }
-  if (method === 'GET' && path.startsWith('/products/')) {
-    const slug = decodeURIComponent(path.slice('/products/'.length));
-    return getCatalogueProductBySlug(slug) as T | null;
-  }
-  if (method === 'GET' && path === '/collections') {
-    return getCatalogueCollections() as T;
-  }
-  if (method === 'GET' && path.startsWith('/collections/')) {
-    const slug = decodeURIComponent(path.slice('/collections/'.length));
-    return getCatalogueCollectionBySlug(slug) as T | null;
-  }
-  if (method === 'GET' && path === '/journal') {
-    return getCatalogueJournal() as T;
-  }
-  if (method === 'GET' && path.startsWith('/journal/')) {
-    const slug = decodeURIComponent(path.slice('/journal/'.length));
-    return getCatalogueJournalBySlug(slug) as T | null;
-  }
+  if (path === '/products') return queryCatalogueProducts(params);
+  if (path === '/products/compare') return getCatalogueComparison(params.get('slugs') || '');
+  if (path === '/products/finder') return scoreWatchFinder(body ? JSON.parse(body) : {});
+  if (path.startsWith('/products/')) return getCatalogueProductBySlug(slugAfter('/products/'));
+  if (path === '/collections') return getCatalogueCollections();
+  if (path.startsWith('/collections/')) return getCatalogueCollectionBySlug(slugAfter('/collections/'));
+  if (path === '/journal') return getCatalogueJournal();
+  if (path.startsWith('/journal/')) return getCatalogueJournalBySlug(slugAfter('/journal/'));
   return null;
 }
 
-export async function apiRequest<T = any>(
-  endpoint: string,
-  options: RequestInit = {}
-): Promise<T> {
-  const token = useAuthStore.getState().token;
-
-  const headers: HeadersInit = {
-    'Content-Type': 'application/json',
-    ...(token ? { Authorization: `Bearer ${token}` } : {}),
-    ...options.headers,
-  };
-
-  try {
-    const response = await fetch(`${BASE_URL}${endpoint}`, {
-      ...options,
-      headers,
-    });
-
-    const data = await response.json().catch(() => null);
-
-    if (!response.ok) {
-      if (response.status === 404 || response.status >= 502) {
-        const fallback = tryCatalogueFallback<T>(endpoint, options);
-        if (fallback !== null) return fallback;
-      }
-      throw new Error(data?.error || `Horological API Error: ${response.statusText || response.status}`);
-    }
-
-    return data;
-  } catch (error) {
-    const fallback = tryCatalogueFallback<T>(endpoint, options);
-    if (fallback !== null) return fallback;
-    throw error;
-  }
+/** Reads from the bundled catalogue. The website has no server. */
+export async function apiRequest<T = any>(endpoint: string, options: { body?: string; method?: string } = {}): Promise<T> {
+  const [path, query = ''] = endpoint.split('?');
+  const result = lookup(path, new URLSearchParams(query), options.body);
+  if (result === null) throw new Error(`Not found: ${endpoint}`);
+  return result as T;
 }

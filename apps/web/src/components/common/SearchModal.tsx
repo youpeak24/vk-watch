@@ -75,7 +75,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
           {/* Quick suggestions */}
           {!query && (
             <div className="pt-6 space-y-3">
-              <p className="text-[10px] uppercase tracking-luxury text-silver">Popular Inquiries</p>
+              <p className="text-[10px] uppercase tracking-luxury text-silver">Popular Searches</p>
               <div className="flex flex-wrap gap-2 text-xs">
                 {['Automatic 40mm', 'Chronograph', 'Minimalist', 'Sapphire Crystal', 'Limited Edition'].map((tag) => (
                   <button
@@ -112,7 +112,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                         {product.title}
                       </p>
                       <p className="text-xs text-silver">
-                        {product.movementType} &bull; {product.caseDiameterMm}mm &bull; ₹{product.price.toLocaleString('en-IN')}
+                        {product.movementType} &bull; {product.caseDiameterMm}mm
                       </p>
                     </div>
                     <ArrowRight className="w-4 h-4 text-silver group-hover:text-charcoal transition-transform group-hover:translate-x-1" />

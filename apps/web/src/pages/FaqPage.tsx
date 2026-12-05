@@ -15,14 +15,6 @@ const faqs = [
     q: 'Can I swap straps between models?',
     a: 'Yes. Most VK TIME timepieces feature tool-free quick-release spring bars, allowing you to alternate between Italian leather, Milanese mesh, and oystersteel links in seconds.',
   },
-  {
-    q: 'What warranty is included with my acquisition?',
-    a: 'Every timepiece comes backed by our comprehensive 5-Year International Master Warranty covering movement precision and manufacturing integrity.',
-  },
-  {
-    q: 'How does complimentary insured shipping work?',
-    a: 'All orders are dispatched via tamper-evident armoured air express couriers (such as Blue Dart Luxury Priority) with full insurance transit coverage until hand-delivered to your signature.',
-  },
 ];
 
 export const FaqPage: React.FC = () => {
@@ -35,7 +27,7 @@ export const FaqPage: React.FC = () => {
           compact
           eyebrow="Frequently Addressed"
           title="Questions & Horological Guidance"
-          description="Answers on warranty, delivery, sizing and care."
+          description="Answers on movements, straps and design."
           image="/images/scenes/banner-journal.svg"
         />
 

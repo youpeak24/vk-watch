@@ -8,7 +8,7 @@ export const sceneArt = (name: string) => `/images/scenes/${name}.svg`;
 const isLegacy = (url?: string) => !url || url.includes('images.unsplash.com');
 
 /**
- * Carts / wishlists saved in the browser before the artwork refresh still
+ * Comparison lists saved in the browser before the artwork refresh still
  * hold retired stock-photo URLs. Point them at the current VK artwork.
  */
 export function refreshProductImages(product: WatchProduct): WatchProduct {

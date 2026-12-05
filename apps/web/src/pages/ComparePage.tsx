@@ -1,16 +1,13 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { X, Plus, Check, SlidersHorizontal, ShoppingBag } from 'lucide-react';
+import { X, Plus, Check, SlidersHorizontal } from 'lucide-react';
 import { useCompareStore } from '../stores/useCompareStore';
-import { useCartStore } from '../stores/useCartStore';
 
 export const ComparePage: React.FC = () => {
   const { watches, removeWatch, clearCompare } = useCompareStore();
-  const addItem = useCartStore((s) => s.addItem);
   const [showDiffOnly, setShowDiffOnly] = useState(false);
 
   const specRows = [
-    { label: 'Price', key: 'price', format: (w: any) => `₹${w.price.toLocaleString('en-IN')}` },
     { label: 'Collection', key: 'collectionName', format: (w: any) => w.collectionName || 'Signature' },
     { label: 'Gender', key: 'gender', format: (w: any) => w.gender },
     { label: 'Movement Calibre', key: 'movement', format: (w: any) => `${w.movementType} (${w.specifications?.calibre || 'Proprietary'})` },
@@ -22,7 +19,6 @@ export const ComparePage: React.FC = () => {
     { label: 'Strap Material', key: 'strapMat', format: (w: any) => w.specifications?.strapMaterial || 'Italian Leather' },
     { label: 'Water Resistance', key: 'waterRes', format: (w: any) => `${w.specifications?.waterResistanceAtm || 5} ATM (${w.specifications?.waterResistanceMeters || 50}M)` },
     { label: 'Power Reserve', key: 'powerRes', format: (w: any) => w.specifications?.powerReserve || '42 Hours' },
-    { label: 'Warranty Duration', key: 'warranty', format: (w: any) => `${w.specifications?.warrantyYears || 3} Years International` },
   ];
 
   if (watches.length === 0) {
@@ -103,16 +99,6 @@ export const ComparePage: React.FC = () => {
                       >
                         {watch.title}
                       </Link>
-                      <p className="text-xs font-serif-luxury text-charcoal">
-                        ₹{watch.price.toLocaleString('en-IN')}
-                      </p>
-                      <button
-                        onClick={() => addItem(watch)}
-                        className="w-full py-2 bg-charcoal text-pure text-[10px] uppercase tracking-wider font-medium hover:bg-gold transition-colors flex items-center justify-center gap-1.5"
-                      >
-                        <ShoppingBag className="w-3 h-3" />
-                        <span>Add to Bag</span>
-                      </button>
                     </div>
                   </th>
                 ))}
